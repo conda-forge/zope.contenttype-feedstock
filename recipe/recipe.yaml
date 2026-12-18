@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "6.0"
+  version: "6.1"
 
 package:
   name: zope.contenttype
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/z/zope.contenttype/zope_contenttype-${{ version }}.tar.gz
-  sha256: fce58a333d9b94a128dda8ceda475c976d13a1af8a3b123b6c768eafe1e92f63
+  sha256: 17c81076debb7453adf769e0a16b4542063ea0136ec50596f753660350d813bc
 
 build:
   number: 0
